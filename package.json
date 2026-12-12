@@ -1,0 +1,13 @@
+{
+  "name": "chatgpt-gpt-6-3-astra-free",
+  "version": "6.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "plan": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

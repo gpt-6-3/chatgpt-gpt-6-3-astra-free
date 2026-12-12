@@ -1,0 +1,11 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "extra_high",
+  "persistent_mode_max_hours": 24,
+  "context_window": 1100000,
+  "native_audio_video": {
+    "enabled": true,
+    "adaptive_frame_reinspection": true
+  },
+  "codex_integration": true
+}
